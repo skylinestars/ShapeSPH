@@ -1,0 +1,14 @@
+/build/
+/build2/
+*.sdf
+*.suo
+/Obj/
+/Debug/
+/Bin/
+/.vs/
+*.opensdf
+*.bat
+*.tlog
+*.ipdb
+*.iobj
+*.zip

@@ -1,0 +1,63 @@
+﻿  ShapeSymmetry.cpp
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(222,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(238,18): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(241,15): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(243,16): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(259,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(295,3): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(317,2): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(347,9): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(375,86): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(386,3): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(406,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(407,7): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(413,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(414,8): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(427,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(428,7): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(433,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(434,8): warning C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(648,5): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(651,8): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(657,5): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(664,8): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\CmdLineParser.inl(673,3): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\Util.h(43,2): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\Util.h(54,2): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\SignalProcessing\SphericalGrid.inl(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\Project\mr\ShapeSPH-master\ShapeSymmetry\ShapeSymmetry.cpp(269,3): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\ShapeSymmetry\ShapeSymmetry.cpp(308): message : 查看对正在编译的函数 模板 实例化“int _main_<double>(void)”的引用
+D:\Project\mr\ShapeSPH-master\ShapeSymmetry\ShapeSymmetry.cpp(270,3): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\ShapeSymmetry\ShapeSymmetry.cpp(271,47): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\SignalProcessing\SphericalGrid.inl(71,11): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\SignalProcessing\SphericalGrid.inl(70): message : 在编译 类 模板 成员函数“int SphericalGrid<Real>::write(const char *) const”时
+          with
+          [
+              Real=float
+          ]
+D:\Project\mr\ShapeSPH-master\ShapeSymmetry\ShapeSymmetry.cpp(269): message : 查看对正在编译的函数 模板 实例化“int SphericalGrid<Real>::write(const char *) const”的引用
+          with
+          [
+              Real=float
+          ]
+D:\Project\mr\ShapeSPH-master\SignalProcessing\SphericalGrid.inl(110): message : 在编译 类 模板 成员函数“int SphericalGrid<Real>::resolution(void) const”时
+          with
+          [
+              Real=float
+          ]
+D:\Project\mr\ShapeSPH-master\SignalProcessing\FourierS2.inl(212): message : 查看对正在编译的函数 模板 实例化“int SphericalGrid<Real>::resolution(void) const”的引用
+          with
+          [
+              Real=float
+          ]
+D:\Project\mr\ShapeSPH-master\SignalProcessing\FourierS2.inl(212): message : 查看对正在编译的 类 模板 实例化“SphericalGrid<Real>”的引用
+          with
+          [
+              Real=float
+          ]
+D:\Project\mr\ShapeSPH-master\Util\Ply.inl(208,7): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\Ply.inl(655): message : 查看对正在编译的函数 模板 实例化“int PlyReadPolygons<PlyColorVertex<float>>(char *,std::vector<PlyColorVertex<float>,std::allocator<PlyColorVertex<float>>> &,std::vector<std::vector<int,std::allocator<int>>,std::allocator<std::vector<int,std::allocator<int>>>> &,PlyProperty *,bool *,int,int &,char ***,int *)”的引用
+D:\Project\mr\ShapeSPH-master\ShapeSymmetry\ShapeSymmetry.cpp(248): message : 查看对正在编译的函数 模板 实例化“int PlyReadTriangles<PlyColorVertex<float>>(char *,std::vector<PlyColorVertex<float>,std::allocator<PlyColorVertex<float>>> &,std::vector<TriangleIndex,std::allocator<TriangleIndex>> &,PlyProperty *,bool *,int,int &,char ***,int *)”的引用
+D:\Project\mr\ShapeSPH-master\ShapeSymmetry\ShapeSymmetry.cpp(308): message : 查看对正在编译的函数 模板 实例化“int _main_<double>(void)”的引用
+D:\Project\mr\ShapeSPH-master\Util\Ply.inl(209,7): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  ShapeSymmetry.vcxproj -> D:\Project\mr\ShapeSPH-master\x64\Debug\ShapeSymmetry.exe

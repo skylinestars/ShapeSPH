@@ -1,0 +1,9 @@
+﻿  PlyFile.cpp
+D:\Project\mr\ShapeSPH-master\Util\FbxFile.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\Project\mr\ShapeSPH-master\Util\PlyFile.cpp(255,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\PlyFile.cpp(258,3): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\PlyFile.cpp(262,7): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\PlyFile.cpp(878,4): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\PlyFile.cpp(881,5): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Project\mr\ShapeSPH-master\Util\PlyFile.cpp(885,9): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  Util.vcxproj -> D:\Project\mr\ShapeSPH-master\x64\Debug\Util.lib
